@@ -1,0 +1,27 @@
+contracts:
+  - instId: "BTC-USDT-SWAP"
+    timeframe: "15m"
+    enabled: true
+  - instId: "ETH-USDT-SWAP"
+    timeframe: "1h"
+    enabled: true
+
+# 持仓模式："long_short"（双向）或 "net"（单向）
+pos_side_mode: "long_short"
+
+# 保证金模式："cross"（全仓）或 "isolated"（逐仓）
+td_mode: "cross"
+
+strategy:
+  signal_enabled: true
+  signal_cooldown_sec: 30
+
+notify:
+  enabled: true
+  telegram_bot_token: ""
+  telegram_chat_id: ""
+  min_interval_sec: 10
+
+equity_log:
+  enabled: true
+  record_time: "00:00"   # 每日记录时刻，"HH:MM"，本地时区
